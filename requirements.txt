@@ -1,0 +1,7 @@
+langgraph
+langchain-core
+tavily-python
+streamlit
+python-dotenv
+pytest
+requests

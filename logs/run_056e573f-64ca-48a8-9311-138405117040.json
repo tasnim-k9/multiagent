@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2026-10-04T21:49:04.232760",
+    "agent": "Supervisor",
+    "duration_seconds": 1.0017569065093994,
+    "input": "apple vs microsoft in terms of revenue",
+    "output": "1. What is the history?\n2. What are the key features?\n3. What is the future?"
+  },
+  {
+    "timestamp": "2026-10-04T21:49:06.238760",
+    "agent": "Research",
+    "duration_seconds": 1.000535249710083,
+    "input": "['1. What is the history?', '2. What are the key features?', '3. What is the future?']",
+    "output": "Mock research data based on: ['1. What is the history?', '2. What are the key features?', '3. What is the future?']"
+  },
+  {
+    "timestamp": "2026-10-04T21:49:08.242738",
+    "agent": "Analysis",
+    "duration_seconds": 1.0006804466247559,
+    "input": "Mock research data based on: ['1. What is the history?', '2. What are the key features?', '3. What is the future?']",
+    "output": "Insights: The topic is very broad. Contradictions: None. Gaps: None."
+  },
+  {
+    "timestamp": "2026-10-04T21:49:10.249611",
+    "agent": "Writer",
+    "duration_seconds": 1.0013456344604492,
+    "input": "Analysis:\nInsights: The topic is very broad. Contradictions: None. Gaps: None.\n\nFeedback from previous round:\n",
+    "output": "# Executive Summary\n\nThis is a mock draft about the topic.\n\n# Details\n\nAnalysis:\nInsights: The topic is very broad. Contradictions: None. Gaps: None.\n\nFeedback from previous round:\n\n\n# Conclusion\n\nDone."
+  },
+  {
+    "timestamp": "2026-10-04T21:49:12.253428",
+    "agent": "Critic",
+    "duration_seconds": 1.0007011890411377,
+    "input": "# Executive Summary\n\nThis is a mock draft about the topic.\n\n# Details\n\nAnalysis:\nInsights: The topic is very broad. Contradictions: None. Gaps: None.\n\nFeedback from previous round:\n\n\n# Conclusion\n\nDone.",
+    "output": "APPROVED"
+  }
+]

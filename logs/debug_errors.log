@@ -1,0 +1,595 @@
+[2026-10-04T22:24:28.007705] [Research Agent] Calling Tavily API for sub-questions...
+[2026-10-04T22:24:32.097663] Tavily Response for 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?': {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': ...
+[2026-10-04T22:24:34.835152] Tavily Response for 'Which emerging propulsion technologies (e.g., nuclear thermal, electric, solar sail) are expected to become operational for deep‑space missions, and what is their current development status?': {'query': 'Which emerging propulsion technologies (e.g., nuclear thermal, electric, solar sail) are expected to become operational for deep‑space missions, and what is their current development status?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'title': 'emerging', 'ur...
+[2026-10-04T22:24:37.144604] Tavily Response for 'How are international policy and legal frameworks expected to evolve to address resource extraction, settlement, and governance on the Moon and other celestial bodies?': {'query': 'How are international policy and legal frameworks expected to evolve to address resource extraction, settlement, and governance on the Moon and other celestial bodies?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://yris.yira.org/column/from-earth...
+[2026-10-04T22:24:39.151542] Tavily Response for 'What role will commercial space stations and lunar habitats play in supporting scientific research, industry, and tourism over the next three decades?': {'query': 'What role will commercial space stations and lunar habitats play in supporting scientific research, industry, and tourism over the next three decades?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.universetoday.com/articles/the-future-of-spa...
+[2026-10-04T22:24:41.572576] Tavily Response for 'What are the anticipated environmental impacts of increased launch frequency and space debris, and what mitigation strategies are being developed?': {'query': 'What are the anticipated environmental impacts of increased launch frequency and space debris, and what mitigation strategies are being developed?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.acgmun.gr/wp-content/uploads/2026/02/EC_T3_FA.pd...
+[2026-10-04T22:24:41.573473] [Research Agent] Combined Tavily results size: 60940 characters
+[2026-10-04T22:24:41.659018] [research Agent] Error on model openai/gpt-oss-120b. Attempt 1/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:24:43.708852] [research Agent] Error on model openai/gpt-oss-120b. Attempt 2/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:24:47.760720] [research Agent] Error on model openai/gpt-oss-120b. Attempt 3/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:24:55.860862] [research Agent] Error on model openai/gpt-oss-120b. Attempt 4/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14562, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:11.974101] [research Agent] Error on model openai/gpt-oss-120b. Attempt 5/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14423, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:43.740092] [Research Agent] Calling Tavily API for sub-questions...
+[2026-10-04T22:25:44.074808] [research Agent] Error on model openai/gpt-oss-120b. Attempt 6/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14302, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:44.147049] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 1/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:46.223798] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 2/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:48.101184] Tavily Response for '1. What were the total annual revenues of Apple and Microsoft for each fiscal year from 2015 to 2023, and how do they compare year‑over‑year?': {'query': '1. What were the total annual revenues of Apple and Microsoft for each fiscal year from 2015 to 2023, and how do they compare year‑over‑year?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.microsoft.com/investor/reports/ar23/index.html', 'tit...
+[2026-10-04T22:25:50.301960] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 3/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:25:50.872222] Tavily Response for '2. How do the revenue streams (e.g., hardware, software, services, cloud, advertising) differ between Apple and Microsoft, and what percentage of each company's total revenue does each segment represent?': {'query': "2. How do the revenue streams (e.g., hardware, software, services, cloud, advertising) differ between Apple and Microsoft, and what percentage of each company's total revenue does each segment represent?", 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'htt...
+[2026-10-04T22:25:52.874258] Tavily Response for '3. What are the quarterly revenue growth rates for Apple and Microsoft over the past four years, and which company has shown more consistent growth?': {'query': '3. What are the quarterly revenue growth rates for Apple and Microsoft over the past four years, and which company has shown more consistent growth?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/markets/stocks/articles/microsof...
+[2026-10-04T22:25:55.102127] Tavily Response for '4. How have major product launches, acquisitions, or strategic initiatives impacted the revenue trajectories of Apple and Microsoft during the same period?': {'query': '4. How have major product launches, acquisitions, or strategic initiatives impacted the revenue trajectories of Apple and Microsoft during the same period?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.theglobeandmail.com/investing/markets/m...
+[2026-10-04T22:25:57.877284] Tavily Response for '5. How do Apple’s and Microsoft’s revenue per employee and revenue per market (e.g., North America, Europe, Asia‑Pacific) compare, and what insights do these metrics provide about their operational efficiency?': {'query': '5. How do Apple’s and Microsoft’s revenue per employee and revenue per market (e.g., North America, Europe, Asia‑Pacific) compare, and what insights do these metrics provide about their operational efficiency?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url'...
+[2026-10-04T22:25:57.878628] [Research Agent] Combined Tavily results size: 16974 characters
+[2026-10-04T22:25:58.414736] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 4/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:26:14.554106] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 5/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:26:46.676964] [research Agent] Error on model qwen/qwen3.8-27b. Attempt 6/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `qwen/qwen3.8-27b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 14897, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:26:46.726397] [research Agent] Error on model openai/gpt-oss-20b. Attempt 1/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:26:48.779886] [research Agent] Error on model openai/gpt-oss-20b. Attempt 2/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:26:52.846042] [research Agent] Error on model openai/gpt-oss-20b. Attempt 3/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:27:00.943566] [research Agent] Error on model openai/gpt-oss-20b. Attempt 4/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14223, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14223, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14223, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14223, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14223, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:27:17.012712] [research Agent] Error on model openai/gpt-oss-20b. Attempt 5/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14274, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14274, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14274, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14274, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14274, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:27:49.093338] [research Agent] Error on model openai/gpt-oss-20b. Attempt 6/5.
+Payload size: 61299 characters.
+Error type: APIStatusError
+Details: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14278, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Status: 413 | Text: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14278, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ | Body: {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14278, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Message: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14278, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}} | Repr: APIStatusError("Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01m054na8decm9sckstxe7675x` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14278, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}")
+Prompt Snippet: You are the Research Agent.
+You receive a set of sub-questions regarding a main research topic.
+Your job is to search the web (using the provided Tavily search tool) for each sub-question and gather relevant factual information.
+Synthesize the raw findings for each sub-question into a comprehensive summary.
+Provide citations or source links where possible.
+
+
+User Input:
+Query: What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?
+Results: {'query': 'What are the projected timelines and milestones for human missions to Mars by major space agencies and private companies up to 2050?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program', 'title': 'SpaceX Mars colonization program - Wikipedia', 'content': '[edit]\n\nSpaceX hoped to begin sending colonists once infrastructure was established on Mars and launch costs from Ea
+--------------------------------------------------
+[2026-10-04T22:35:56.817337] [UI] Rendering node 'supervisor', content length: 504, status: Supervisor is breaking down the topic...
+[2026-10-04T22:35:56.819661] [Research Agent] Calling Tavily API for sub-questions...
+[2026-10-04T22:35:59.388716] Tavily Response for 'What were the total annual revenues of Apple and Microsoft for each of the past five fiscal years?': {'query': 'What were the total annual revenues of Apple and Microsoft for each of the past five fiscal years?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/news/apple-vs-microsoft-evaluating-two-130001776.html', 'title': "Apple vs. Micros...
+[2026-10-04T22:36:01.501135] Tavily Response for 'How do the revenue growth rates of Apple and Microsoft compare year‑over‑year during the same period?': {'query': 'How do the revenue growth rates of Apple and Microsoft compare year‑over‑year during the same period?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://tickeron.com/blogs/apple-aapl-vs-microsoft-msft-comparing-two-tech-giants-in-a-shifting-market-12...
+[2026-10-04T22:36:03.754345] Tavily Response for 'What are the primary revenue segments (e.g., hardware, software, services, cloud) for each company, and what proportion does each segment contribute to total revenue?': {'query': 'What are the primary revenue segments (e.g., hardware, software, services, cloud) for each company, and what proportion does each segment contribute to total revenue?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/technology/art...
+[2026-10-04T22:36:08.375288] Tavily Response for 'How have major product launches or strategic acquisitions impacted the revenue trajectories of Apple and Microsoft over the last decade?': {'query': 'How have major product launches or strategic acquisitions impacted the revenue trajectories of Apple and Microsoft over the last decade?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/markets/stocks/articles/microsoft-vs-apple-c...
+[2026-10-04T22:36:08.377115] [Research Agent] Combined Tavily results size: 13407 characters
+[2026-10-04T22:36:14.185385] [UI] Rendering node 'research', content length: 0, status: Researching sub-questions...
+[2026-10-04T22:36:14.983258] [UI] Rendering node 'analysis', content length: 617, status: Analyzing research data...
+[2026-10-04T22:36:16.447377] [UI] Rendering node 'writer', content length: 2051, status: Drafting report...
+[2026-10-04T22:36:17.491579] [UI] Rendering node 'critic', content length: 268, status: Reviewing draft...
+[2026-10-04T22:36:33.296618] [UI] Rendering node 'writer', content length: 2551, status: Drafting report...
+[2026-10-04T22:36:36.058537] [UI] Rendering node 'critic', content length: 3837, status: Reviewing draft...
+[2026-10-04T22:36:58.079518] [UI] Rendering node 'writer', content length: 3824, status: Drafting report...
+[2026-10-04T22:37:00.652891] [UI] Rendering node 'critic', content length: 4293, status: Reviewing draft...
+[2026-10-04T22:37:30.291692] [UI] Rendering node 'writer', content length: 3390, status: Drafting report...
+[2026-10-04T22:37:33.102460] [UI] Rendering node 'critic', content length: 4191, status: Reviewing draft...
+[2026-10-04T22:38:02.658361] [UI] Rendering node 'writer', content length: 6711, status: Drafting report...
+[2026-10-04T22:38:13.210921] [UI] Rendering node 'critic', content length: 4439, status: Reviewing draft...
+[2026-10-04T22:38:46.539828] [UI] Rendering node 'writer', content length: 8872, status: Drafting report...
+[2026-10-04T22:39:03.520580] [UI] Rendering node 'critic', content length: 4544, status: Reviewing draft...
+[2026-10-04T22:45:18.177834] [UI] Rendering node 'supervisor', content length: 491, status: Supervisor is breaking down the topic...
+[2026-10-04T22:45:18.183688] [Research Agent] Calling Tavily API for sub-questions...
+[2026-10-04T22:45:21.033276] Tavily Response for 'What were Apple’s and Microsoft’s total annual revenues for each fiscal year from 2018 to 2023?': {'query': 'What were Apple’s and Microsoft’s total annual revenues for each fiscal year from 2018 to 2023?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.microsoft.com/investor/reports/ar25/index.html', 'title': 'Microsoft 2025 Annual Report', 'content'...
+[2026-10-04T22:45:22.476046] Tavily Response for 'How do the revenue growth rates of Apple and Microsoft compare over the same period?': {'query': 'How do the revenue growth rates of Apple and Microsoft compare over the same period?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.fool.com/coverage/charts/2026/04/28/microsoft-vs-apple-comparing-trajectories-in-revenue', 'title': 'Microsoft...
+[2026-10-04T22:45:24.708334] Tavily Response for 'What proportion of each company’s revenue comes from their top three business segments (e.g., hardware, services, cloud) for the most recent fiscal year?': {'query': 'What proportion of each company’s revenue comes from their top three business segments (e.g., hardware, services, cloud) for the most recent fiscal year?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://investor.oracle.com/investor-news/news-detail...
+[2026-10-04T22:45:27.212577] Tavily Response for 'How do Apple’s and Microsoft’s geographic revenue distributions differ across major regions (North America, Europe, Asia‑Pacific) in the latest fiscal year?': {'query': 'How do Apple’s and Microsoft’s geographic revenue distributions differ across major regions (North America, Europe, Asia‑Pacific) in the latest fiscal year?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://bullfincher.io/companies/apple/revenue-by-...
+[2026-10-04T22:45:27.214436] [Research Agent] Combined Tavily results size: 12632 characters
+[2026-10-04T22:45:28.050035] [UI] Rendering node 'research', content length: 0, status: Researching sub-questions...
+[2026-10-04T22:45:28.827360] [UI] Rendering node 'analysis', content length: 491, status: Analyzing research data...
+[2026-10-04T22:45:29.702494] [UI] Rendering node 'writer', content length: 1179, status: Drafting report...
+[2026-10-04T22:45:30.415933] [UI] Rendering node 'critic', content length: 208, status: Reviewing draft...
+[2026-10-04T22:45:31.831394] [UI] Rendering node 'writer', content length: 1859, status: Drafting report...
+[2026-10-04T22:45:35.031036] [UI] Rendering node 'critic', content length: 3853, status: Reviewing draft...
+[2026-10-04T22:45:38.225980] [UI] Rendering node 'writer', content length: 3397, status: Drafting report...
+[2026-10-04T22:45:55.729137] [UI] Rendering node 'critic', content length: 4194, status: Reviewing draft...
+[2026-10-04T22:46:12.868411] [UI] Rendering node 'writer', content length: 7091, status: Drafting report...
+[2026-10-04T22:46:36.469805] [UI] Rendering node 'critic', content length: 3708, status: Reviewing draft...
+[2026-10-04T22:46:53.326838] [UI] Rendering node 'writer', content length: 5162, status: Drafting report...
+[2026-10-04T22:47:15.051671] [UI] Rendering node 'critic', content length: 4604, status: Reviewing draft...
+[2026-10-04T22:47:33.403099] [UI] Rendering node 'writer', content length: 6594, status: Drafting report...
+[2026-10-04T22:47:57.038111] [UI] Rendering node 'critic', content length: 4617, status: Reviewing draft...
+[2026-10-04T23:29:42.684099] [UI] Rendering node 'supervisor', content length: 806, status: Supervisor is breaking down the topic...
+[2026-10-04T23:29:42.717769] [Research Agent] Calling Tavily API for sub-questions...
+[2026-10-04T23:29:46.246899] Tavily Response for '1. What were the total annual revenues of Apple and Microsoft for the past five fiscal years (e.g., 2019‑2023), and how have they changed year‑over‑year?': {'query': '1. What were the total annual revenues of Apple and Microsoft for the past five fiscal years (e.g., 2019‑2023), and how have they changed year‑over‑year?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.microsoft.com/investor/reports/ar23/index...
+[2026-10-04T23:29:48.553884] Tavily Response for '2. How does the revenue composition differ between Apple and Microsoft (e.g., hardware, software, services, cloud, advertising) for the most recent fiscal year?': {'query': '2. How does the revenue composition differ between Apple and Microsoft (e.g., hardware, software, services, cloud, advertising) for the most recent fiscal year?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.facebook.com/100083410515239/posts...
+[2026-10-04T23:29:51.168947] Tavily Response for '3. What are the quarterly revenue growth rates for Apple and Microsoft over the last two fiscal years, and which company showed more consistent growth?': {'query': '3. What are the quarterly revenue growth rates for Apple and Microsoft over the last two fiscal years, and which company showed more consistent growth?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://www.microsoft.com/investor/reports/ar25/index.h...
+[2026-10-04T23:29:53.727273] Tavily Response for '4. How do the profit margins (gross, operating, and net) compare between Apple and Microsoft in the latest fiscal year, and what factors drive any differences?': {'query': '4. How do the profit margins (gross, operating, and net) compare between Apple and Microsoft in the latest fiscal year, and what factors drive any differences?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/markets/stocks/articl...
+[2026-10-04T23:29:57.299976] Tavily Response for '5. How have major strategic initiatives (e.g., Apple’s services expansion, Microsoft’s cloud and AI investments) impacted each company’s revenue streams over the past three years?': {'query': '5. How have major strategic initiatives (e.g., Apple’s services expansion, Microsoft’s cloud and AI investments) impacted each company’s revenue streams over the past three years?', 'follow_up_questions': None, 'answer': None, 'images': [], 'results': [{'url': 'https://finance.yahoo.com/m...
+[2026-10-04T23:29:57.303885] [Research Agent] Combined Tavily results size: 16712 characters
+[2026-10-04T23:30:02.445691] [UI] Rendering node 'research', content length: 0, status: Researching sub-questions...
+[2026-10-04T23:30:03.448164] [UI] Rendering node 'analysis', content length: 573, status: Analyzing research data...
+[2026-10-04T23:30:04.475169] [UI] Rendering node 'writer', content length: 1205, status: Drafting report...
+[2026-10-04T23:30:07.853167] [UI] Rendering node 'critic', content length: 1131, status: Reviewing draft...
+[2026-10-04T23:30:10.212814] [UI] Rendering node 'writer', content length: 2849, status: Drafting report...
+[2026-10-04T23:30:19.644811] [UI] Rendering node 'critic', content length: 252, status: Reviewing draft...
+[2026-10-04T23:30:33.775470] [UI] Rendering node 'writer', content length: 2325, status: Drafting report...
+[2026-10-04T23:30:34.661468] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-04T23:34:15.683852] [supervisor] Calling Ollama model=llama3.2:3b, payload=336 chars
+[2026-10-04T23:34:32.175269] [supervisor] Ollama response: 753 chars. First 200: '1. What are the primary sources of income for Indian farmers, and how have they changed over the past decade?\n\n2. How do Indian farmers typically allocate their time and resources across different asp'
+[2026-10-04T23:34:32.185788] [UI] Rendering node 'supervisor', content length: 749, status: Supervisor is breaking down the topic...
+[2026-10-04T23:34:32.189078] [Research] Starting. Tavily available: True
+[2026-10-04T23:34:35.829904] [Tavily] '1. What are the primary sources of income for Indian farmers' -> 10 results
+[2026-10-04T23:34:35.834200] [Tavily] clean_text=2651 chars
+[2026-10-04T23:34:38.073276] [Tavily] '2. How do Indian farmers typically allocate their time and r' -> 10 results
+[2026-10-04T23:34:38.077207] [Tavily] clean_text=625 chars
+[2026-10-04T23:34:41.362441] [Tavily] '3. What are the most common farming practices and techniques' -> 10 results
+[2026-10-04T23:34:41.379544] [Tavily] clean_text=2512 chars
+[2026-10-04T23:34:44.126064] [Tavily] '4. How do Indian farmers access and utilize modern technolog' -> 10 results
+[2026-10-04T23:34:44.137844] [Tavily] clean_text=2647 chars
+[2026-10-04T23:34:46.363308] [Tavily] '5. What are the major challenges faced by Indian farmers in ' -> 10 results
+[2026-10-04T23:34:46.367923] [Tavily] clean_text=2582 chars
+[2026-10-04T23:34:46.374836] [Research] Combined Tavily payload: 11855 chars
+[2026-10-04T23:34:46.387095] [research] Calling Ollama model=llama3.2:3b, payload=12214 chars
+[2026-10-04T23:37:34.553053] [research] Ollama response: 4086 chars. First 200: "Here are the summaries of the sub-questions:\n\n**Query 1: What are the primary sources of income for Indian farmers, and how have they changed over the past decade?**\n\nIndian farmers' primary sources o"
+[2026-10-04T23:37:34.555079] [Research] LLM result: 4086 chars. First 300: "Here are the summaries of the sub-questions:\n\n**Query 1: What are the primary sources of income for Indian farmers, and how have they changed over the past decade?**\n\nIndian farmers' primary sources of income have changed over the past decade. According to the Union Budget 2026, the government has a"
+[2026-10-04T23:39:05.490816] [UI] Rendering node 'supervisor', content length: 76, status: Supervisor is breaking down the topic...
+[2026-10-04T23:39:07.144916] [UI] Rendering node 'research', content length: 115, status: Researching sub-questions...
+[2026-10-04T23:39:08.662103] [UI] Rendering node 'analysis', content length: 89, status: Analyzing research data...
+[2026-10-04T23:39:10.187079] [UI] Rendering node 'writer', content length: 212, status: Drafting report...
+[2026-10-04T23:39:11.760576] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-04T23:52:38.964118] [supervisor] Calling Ollama model=llama3.2:3b, payload=316 chars
+[2026-10-04T23:52:54.794984] [supervisor] Ollama response: 697 chars. First 200: '1. What are the primary factors contributing to the decline of small-scale farming in India, and how can they be addressed?\n2. How do government initiatives such as the Pradhan Mantri Krishi Sinchayee'
+[2026-10-04T23:52:54.806936] [UI] Rendering node 'supervisor', content length: 697, status: Supervisor is breaking down the topic...
+[2026-10-04T23:52:54.829137] [Research] Starting. Tavily available: True
+[2026-10-04T23:52:59.839586] [Tavily] '1. What are the primary factors contributing to the decline ' -> 10 results
+[2026-10-04T23:52:59.844181] [Tavily] clean_text=2657 chars
+[2026-10-04T23:53:03.603706] [Tavily] '2. How do government initiatives such as the Pradhan Mantri ' -> 10 results
+[2026-10-04T23:53:03.614068] [Tavily] clean_text=1333 chars
+[2026-10-04T23:53:06.478085] [Tavily] '3. What role do climate change and weather patterns play in ' -> 10 results
+[2026-10-04T23:53:06.489687] [Tavily] clean_text=2605 chars
+[2026-10-04T23:53:09.754286] [Tavily] '4. How do Indian farmers access and utilize digital technolo' -> 10 results
+[2026-10-04T23:53:09.769538] [Tavily] clean_text=2651 chars
+[2026-10-04T23:53:12.221123] [Tavily] '5. What are the most significant challenges faced by Indian ' -> 10 results
+[2026-10-04T23:53:12.245945] [Tavily] clean_text=2582 chars
+[2026-10-04T23:53:12.283411] [Research] Combined Tavily payload: 12614 chars
+[2026-10-04T23:53:12.322022] [research] Calling Ollama model=llama3.2:3b, payload=12973 chars
+[2026-10-04T23:56:07.167000] [research] Ollama response: 5435 chars. First 200: 'Based on the search results, here are the comprehensive summaries for each sub-question:\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how c'
+[2026-10-04T23:56:07.171475] [Research] LLM result: 5435 chars. First 300: 'Based on the search results, here are the comprehensive summaries for each sub-question:\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how can they be addressed?**\n\nThe primary factors contributing to the decline of small-scale farming in I'
+[2026-10-04T23:56:19.729652] [supervisor] Calling Ollama model=llama3.2:3b, payload=335 chars
+[2026-10-04T23:56:19.992197] [supervisor] Calling Ollama model=llama3.2:3b, payload=335 chars
+[2026-10-04T23:56:30.354505] [supervisor] Ollama response: 773 chars. First 200: '1. What are the primary factors contributing to the decline of small and marginal farmers in India, and how can these factors be addressed?\n\n2. How do climate change and weather patterns affect crop y'
+[2026-10-04T23:56:37.412762] [supervisor] Calling Ollama model=llama3.2:3b, payload=335 chars
+[2026-10-04T23:56:38.458911] [supervisor] Ollama response: 582 chars. First 200: '1. What are the most significant challenges faced by Indian farmers in terms of access to credit and financial resources?\n2. How do Indian farmers perceive the impact of climate change on their agricu'
+[2026-10-04T23:56:51.058239] [supervisor] Ollama response: 744 chars. First 200: '1. What are the primary factors contributing to the decline of small and marginal farmers in India, and how can they be addressed?\n\n2. How do climate change and weather patterns affect crop yields and'
+[2026-10-04T23:56:51.074464] [UI] Rendering node 'supervisor', content length: 740, status: Supervisor is breaking down the topic...
+[2026-10-04T23:56:51.081450] [Research] Starting. Tavily available: True
+[2026-10-04T23:56:55.241618] [Tavily] '1. What are the primary factors contributing to the decline ' -> 10 results
+[2026-10-04T23:56:55.247088] [Tavily] clean_text=1106 chars
+[2026-10-04T23:56:57.492260] [Tavily] '2. How do climate change and weather patterns affect crop yi' -> 10 results
+[2026-10-04T23:56:57.515838] [Tavily] clean_text=1118 chars
+[2026-10-04T23:56:59.749136] [Tavily] '3. What are the most significant challenges faced by farmers' -> 10 results
+[2026-10-04T23:56:59.752882] [Tavily] clean_text=1194 chars
+[2026-10-04T23:57:02.137649] [Tavily] '4. In what ways do government policies and initiatives impac' -> 10 results
+[2026-10-04T23:57:02.143513] [Tavily] clean_text=1425 chars
+[2026-10-04T23:57:04.318345] [Tavily] '5. How do social and cultural factors, such as community sup' -> 10 results
+[2026-10-04T23:57:04.322830] [Tavily] clean_text=1404 chars
+[2026-10-04T23:57:04.325281] [Research] Combined Tavily payload: 7076 chars
+[2026-10-04T23:57:04.330936] [research] Calling Ollama model=llama3.2:3b, payload=7435 chars
+[2026-10-04T23:59:20.034677] [supervisor] Calling Ollama model=llama3.2:3b, payload=316 chars
+[2026-10-04T23:59:24.174796] [research] Ollama response: 5324 chars. First 200: 'Based on the provided sub-questions and search results, here are the comprehensive summaries:\n\n**Query 1: What are the primary factors contributing to the decline of small and marginal farmers in Indi'
+[2026-10-04T23:59:24.177540] [Research] LLM result: 5324 chars. First 300: 'Based on the provided sub-questions and search results, here are the comprehensive summaries:\n\n**Query 1: What are the primary factors contributing to the decline of small and marginal farmers in India, and how can they be addressed?**\n\nThe primary factors contributing to the decline of small and ma'
+[2026-10-04T23:59:33.751760] [supervisor] Ollama response: 871 chars. First 200: '1. What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?\n\n2. How do Indian farmers currently access and utilize digital te'
+[2026-10-04T23:59:33.760845] [UI] Rendering node 'supervisor', content length: 867, status: Supervisor is breaking down the topic...
+[2026-10-04T23:59:33.764226] [Research] Starting. Tavily available: True
+[2026-10-04T23:59:37.654975] [Tavily] '1. What are the primary factors contributing to the decline ' -> 10 results
+[2026-10-04T23:59:37.659718] [Tavily] clean_text=1403 chars
+[2026-10-04T23:59:40.160017] [Tavily] '2. How do Indian farmers currently access and utilize digita' -> 10 results
+[2026-10-04T23:59:40.164111] [Tavily] clean_text=1434 chars
+[2026-10-04T23:59:45.023497] [Tavily] '3. What are the most effective policies and programs impleme' -> 10 results
+[2026-10-04T23:59:45.031336] [Tavily] clean_text=1440 chars
+[2026-10-04T23:59:47.685789] [Tavily] '4. In what ways do climate change and weather patterns affec' -> 10 results
+[2026-10-04T23:59:47.689220] [Tavily] clean_text=1071 chars
+[2026-10-04T23:59:50.451259] [Tavily] '5. How do social and cultural factors, such as community tie' -> 10 results
+[2026-10-04T23:59:50.455808] [Tavily] clean_text=1242 chars
+[2026-10-04T23:59:50.461966] [Research] Combined Tavily payload: 7546 chars
+[2026-10-04T23:59:50.470200] [research] Calling Ollama model=llama3.2:3b, payload=7905 chars
+[2026-10-05T00:02:33.899727] [research] Ollama response: 5099 chars. First 200: '**Summary of Sub-Questions and Comprehensive Answers**\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?**'
+[2026-10-05T00:02:33.906388] [Research] LLM result: 5099 chars. First 300: '**Summary of Sub-Questions and Comprehensive Answers**\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?**\n\nThe primary factors contributing to the decline of small-scale farming in India include:\n\n1. Clima'
+[2026-10-05T00:02:33.920056] [UI] Rendering node 'research', content length: 5099, status: Researching sub-questions...
+[2026-10-05T00:02:33.966130] [analysis] Calling Ollama model=llama3.2:3b, payload=5471 chars
+[2026-10-05T00:03:56.460589] [analysis] Ollama response: 2886 chars. First 200: '**Insights:**\n\n1. The decline of small-scale farming in India is a complex issue with multiple factors contributing to it, including climate change, unsustainable agricultural practices, and adoption '
+[2026-10-05T00:03:56.476174] [UI] Rendering node 'analysis', content length: 2886, status: Analyzing research data...
+[2026-10-05T00:03:56.521100] [writer] Calling Ollama model=llama3.2:3b, payload=3257 chars
+[2026-10-05T00:05:21.706924] [writer] Ollama response: 4172 chars. First 200: '**Final Research Report: The Complex Issue of Small-Scale Farming in India**\n\n**Executive Summary**\n\nSmall-scale farming in India is a complex issue with multiple factors contributing to its decline. '
+[2026-10-05T00:05:21.738349] [UI] Rendering node 'writer', content length: 4172, status: Drafting report...
+[2026-10-05T00:05:21.786696] [critic] Calling Ollama model=llama3.2:3b, payload=4559 chars
+[2026-10-05T00:05:42.724515] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T00:05:42.746016] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-05T00:11:00.343460] [supervisor] Calling Ollama model=llama3.2:3b, payload=351 chars
+[2026-10-05T00:11:13.179443] [supervisor] Ollama response: 396 chars. First 200: '1. What was the total revenue of Apple in the fiscal year 2022 compared to Microsoft?\n2. How has the revenue of Apple compared to Microsoft changed over the past 5 years?\n3. What is the market share o'
+[2026-10-05T00:11:13.186445] [UI] Rendering node 'supervisor', content length: 281, status: Supervisor is breaking down the topic...
+[2026-10-05T00:11:13.189677] [Research] Starting. Tavily available: True
+[2026-10-05T00:11:16.638092] [Tavily] '1. What was the total revenue of Apple in the fiscal year 20' -> 10 results
+[2026-10-05T00:11:16.641577] [Tavily] clean_text=748 chars
+[2026-10-05T00:11:17.971559] [Tavily] '2. How has the revenue of Apple compared to Microsoft change' -> 10 results
+[2026-10-05T00:11:17.976866] [Tavily] clean_text=733 chars
+[2026-10-05T00:11:20.617334] [Tavily] '3. What is the market share of Apple and Microsoft in terms ' -> 10 results
+[2026-10-05T00:11:20.619994] [Tavily] clean_text=885 chars
+[2026-10-05T00:11:20.622448] [Research] Combined Tavily payload: 2700 chars
+[2026-10-05T00:11:20.661461] [research] Calling Ollama model=llama3.2:3b, payload=3059 chars
+[2026-10-05T00:12:34.055639] [research] Ollama response: 2794 chars. First 200: "**Summary of Research Findings**\n\n**Query 1: Total Revenue of Apple in Fiscal Year 2022 Compared to Microsoft**\n\nAccording to the search results, Microsoft's trailing-12-month revenue has increased 44"
+[2026-10-05T00:12:34.060162] [Research] LLM result: 2794 chars. First 300: "**Summary of Research Findings**\n\n**Query 1: Total Revenue of Apple in Fiscal Year 2022 Compared to Microsoft**\n\nAccording to the search results, Microsoft's trailing-12-month revenue has increased 44% over the last three years, with total cloud revenue growing 26% year over year last quarter to $51"
+[2026-10-05T00:12:34.075033] [UI] Rendering node 'research', content length: 2794, status: Researching sub-questions...
+[2026-10-05T00:12:34.082348] [analysis] Calling Ollama model=llama3.2:3b, payload=3166 chars
+[2026-10-05T00:13:29.226618] [analysis] Ollama response: 1766 chars. First 200: "**Insights**\n\nBased on the research summaries, the following insights can be drawn:\n\n1. Microsoft's trailing-12-month revenue has increased 44% over the last three years, with total cloud revenue grow"
+[2026-10-05T00:13:29.244080] [UI] Rendering node 'analysis', content length: 1766, status: Analyzing research data...
+[2026-10-05T00:13:29.279590] [writer] Calling Ollama model=llama3.2:3b, payload=2137 chars
+[2026-10-05T00:14:27.626916] [writer] Ollama response: 2867 chars. First 200: '**Final Research Report: Microsoft and Apple Revenue Growth**\n\n**Executive Summary**\n\nThis report provides an analysis of the revenue growth of Microsoft and Apple over the past five years, with a foc'
+[2026-10-05T00:14:27.697201] [UI] Rendering node 'writer', content length: 2867, status: Drafting report...
+[2026-10-05T00:14:27.708167] [critic] Calling Ollama model=llama3.2:3b, payload=3254 chars
+[2026-10-05T00:14:43.563529] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T00:14:43.582775] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-05T00:19:26.569597] [supervisor] Calling Ollama model=llama3.2:3b, payload=354 chars
+[2026-10-05T00:19:39.984154] [supervisor] Ollama response: 853 chars. First 200: '1. What are the estimated production costs of electric vehicles (EVs) and hydrogen fuel cell electric vehicles (FCEVs) by 2026, and how do they compare to each other?\n\n2. What are the projected ranges'
+[2026-10-05T00:19:39.993910] [UI] Rendering node 'supervisor', content length: 506, status: Supervisor is breaking down the topic...
+[2026-10-05T00:19:39.998316] [Research] Starting. Tavily available: True
+[2026-10-05T00:19:44.250805] [Tavily] '1. What are the estimated production costs of electric vehic' -> 10 results
+[2026-10-05T00:19:44.261423] [Tavily] clean_text=691 chars
+[2026-10-05T00:19:46.704098] [Tavily] '2. What are the projected ranges and refueling times for EVs' -> 10 results
+[2026-10-05T00:19:46.709567] [Tavily] clean_text=700 chars
+[2026-10-05T00:19:49.157547] [Tavily] '3. What are the current and projected environmental impacts ' -> 7 results
+[2026-10-05T00:19:49.275247] [Tavily] clean_text=776 chars
+[2026-10-05T00:19:49.282457] [Research] Combined Tavily payload: 2726 chars
+[2026-10-05T00:19:49.316841] [research] Calling Ollama model=llama3.2:3b, payload=3085 chars
+[2026-10-05T00:20:52.612083] [research] Ollama response: 2510 chars. First 200: '**Summary of Research Findings**\n\n**Query 1: Estimated Production Costs of EVs and FCEVs by 2026**\n\nThe estimated production costs of electric vehicles (EVs) and hydrogen fuel cell electric vehicles ('
+[2026-10-05T00:20:52.621813] [Research] LLM result: 2510 chars. First 300: '**Summary of Research Findings**\n\n**Query 1: Estimated Production Costs of EVs and FCEVs by 2026**\n\nThe estimated production costs of electric vehicles (EVs) and hydrogen fuel cell electric vehicles (FCEVs) by 2026 vary. According to Coltura, the Nissan LEAF S+ FWD is the lowest-priced new 300-mile '
+[2026-10-05T00:20:52.639365] [UI] Rendering node 'research', content length: 2510, status: Researching sub-questions...
+[2026-10-05T00:20:52.647243] [analysis] Calling Ollama model=llama3.2:3b, payload=3034 chars
+[2026-10-05T00:22:03.372519] [analysis] Ollama response: 2352 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Estimated Production Costs**: The lowest-priced new 300-mile EV by 2026 is the Nissan LEAF S+ FWD with a listed MSRP of $29,990 a"
+[2026-10-05T00:22:03.391412] [UI] Rendering node 'analysis', content length: 2352, status: Analyzing research data...
+[2026-10-05T00:22:03.398429] [writer] Calling Ollama model=llama3.2:3b, payload=3163 chars
+[2026-10-05T00:24:07.954572] [writer] Ollama response: 5019 chars. First 200: '**Final Research Report: Electric Vehicles (EVs) and Fuel Cell Electric Vehicles (FCEVs)**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the current state of Electric Vehicles ('
+[2026-10-05T00:24:07.971541] [UI] Rendering node 'writer', content length: 5019, status: Drafting report...
+[2026-10-05T00:24:07.981468] [critic] Calling Ollama model=llama3.2:3b, payload=5406 chars
+[2026-10-05T00:24:35.361186] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T00:24:35.379724] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-05T00:40:53.616847] [supervisor] Calling Ollama model=llama3.2:3b, payload=387 chars
+[2026-10-05T00:41:13.142832] [supervisor] Ollama response: 722 chars. First 200: "I can't provide a definitive answer between Apple and Samsung as it's subjective and depends on individual preferences and needs. However, I can help you break down the comparison into specific sub-qu"
+[2026-10-05T00:41:13.162405] [UI] Rendering node 'supervisor', content length: 247, status: Supervisor is breaking down the topic...
+[2026-10-05T00:41:13.172036] [Research] Starting. Tavily available: True
+[2026-10-05T00:41:16.225159] [Tavily] '1. What are the key differences in display technology betwee' -> 10 results
+[2026-10-05T00:41:16.228168] [Tavily] clean_text=737 chars
+[2026-10-05T00:41:18.036055] [Tavily] '2. How do Apple and Samsung compare in terms of camera capab' -> 10 results
+[2026-10-05T00:41:18.039051] [Tavily] clean_text=745 chars
+[2026-10-05T00:41:19.512578] [Tavily] '3. Which operating system (iOS or Android) is more secure an' -> 10 results
+[2026-10-05T00:41:19.514814] [Tavily] clean_text=727 chars
+[2026-10-05T00:41:19.517997] [Research] Combined Tavily payload: 2509 chars
+[2026-10-05T00:41:19.524372] [research] Calling Ollama model=llama3.2:3b, payload=2868 chars
+[2026-10-05T00:42:11.280650] [research] Ollama response: 2265 chars. First 200: '**Summary of Research Findings**\n\n**Query 1: What are the key differences in display technology between Apple and Samsung devices?**\n\nThe main differences in display technology between Apple and Samsu'
+[2026-10-05T00:42:11.286799] [Research] LLM result: 2265 chars. First 300: '**Summary of Research Findings**\n\n**Query 1: What are the key differences in display technology between Apple and Samsung devices?**\n\nThe main differences in display technology between Apple and Samsung devices lie in their respective strengths and weaknesses. Samsung excels in display technology, p'
+[2026-10-05T00:42:11.299295] [UI] Rendering node 'research', content length: 2265, status: Researching sub-questions...
+[2026-10-05T00:42:11.306763] [analysis] Calling Ollama model=llama3.2:3b, payload=2789 chars
+[2026-10-05T00:43:27.308029] [analysis] Ollama response: 3058 chars. First 200: "**Analysis and Insights**\n\n**Key Findings & Empirical Data:**\n\n1. **Display Technology:**\n\t* Samsung's high-end models, such as the Galaxy S10, receive the highest ever A+ rating from DisplayMate.\n\t* "
+[2026-10-05T00:43:27.324782] [UI] Rendering node 'analysis', content length: 3058, status: Analyzing research data...
+[2026-10-05T00:43:27.335347] [writer] Calling Ollama model=llama3.2:3b, payload=3869 chars
+[2026-10-05T00:46:00.318484] [writer] Ollama response: 5922 chars. First 200: '**Final Research Report: Comparative Analysis of Samsung and Apple Smartphones**\n\n**Executive Summary**\n\nThis report provides a comprehensive analysis of the key features and capabilities of Samsung a'
+[2026-10-05T00:46:00.335684] [UI] Rendering node 'writer', content length: 5922, status: Drafting report...
+[2026-10-05T00:46:00.343645] [critic] Calling Ollama model=llama3.2:3b, payload=6309 chars
+[2026-10-05T00:46:34.108845] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T00:46:34.139664] [UI] Rendering node 'critic', content length: 8, status: Reviewing draft...
+[2026-10-05T01:03:30.194820] [supervisor] Calling Ollama model=llama3.2:3b, payload=435 chars
+[2026-10-05T01:03:47.556392] [supervisor] Ollama response: 991 chars. First 200: '1. What are the primary differences in the design and implementation of Microservices architecture compared to Monolithic architecture, and how do these differences impact lifecycle workflows?\n\n2. How'
+[2026-10-05T01:03:51.453557] [Research] Combined Tavily payload: 2533 chars
+[2026-10-05T01:03:51.463964] [research] Calling Ollama model=llama3.2:3b, payload=2892 chars
+[2026-10-05T01:04:54.807536] [research] Ollama response: 3229 chars. First 200: '**Summary of Research Findings**\n\n**Query 1: Primary differences in Microservices and Monolithic architectures**\n\nThe primary differences between Microservices and Monolithic architectures lie in thei'
+[2026-10-05T01:04:54.814134] [Research] LLM result: 3229 chars. First 300: '**Summary of Research Findings**\n\n**Query 1: Primary differences in Microservices and Monolithic architectures**\n\nThe primary differences between Microservices and Monolithic architectures lie in their design and implementation. Microservices architecture is built on individual services that can be '
+[2026-10-05T01:04:54.835602] [analysis] Calling Ollama model=llama3.2:3b, payload=3753 chars
+[2026-10-05T01:05:50.210411] [analysis] Ollama response: 2451 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Primary differences between Microservices and Monolithic architectures:**\n\t* Microservices: compartmentalized, modular, loosely c"
+[2026-10-05T01:05:50.224429] [writer] Calling Ollama model=llama3.2:3b, payload=3262 chars
+[2026-10-05T01:08:00.119026] [writer] Ollama response: 4834 chars. First 200: '**Final Research Report: Microservices, Monolithic, and Serverless Architectures**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of Microservices, Monolithic, and Serverless archit'
+[2026-10-05T01:08:00.144640] [critic] Calling Ollama model=llama3.2:3b, payload=5221 chars
+[2026-10-05T01:08:25.984336] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T01:10:54.037524] [supervisor] Calling Ollama model=llama3.2:3b, payload=346 chars
+[2026-10-05T01:11:01.438314] [supervisor] Ollama response: 457 chars. First 200: '1. What are the key differences in display technology between Apple and Samsung devices?\n2. How do Apple and Samsung compare in terms of battery life and charging capabilities?\n3. What are the differe'
+[2026-10-05T01:11:05.425433] [Research] Combined Tavily payload: 2222 chars
+[2026-10-05T01:11:05.432691] [research] Calling Ollama model=llama3.2:3b, payload=2581 chars
+[2026-10-05T01:12:02.811700] [research] Ollama response: 2619 chars. First 200: '**Summary of Key Differences between Apple and Samsung Devices**\n\n**Display Technology**\n\nThe main differences in display technology between Apple and Samsung devices lie in their respective strengths'
+[2026-10-05T01:12:02.818648] [Research] LLM result: 2619 chars. First 300: '**Summary of Key Differences between Apple and Samsung Devices**\n\n**Display Technology**\n\nThe main differences in display technology between Apple and Samsung devices lie in their respective strengths and weaknesses. Apple excels in terms of technology and ecosystem, while Samsung scores over Apple '
+[2026-10-05T01:12:02.836311] [analysis] Calling Ollama model=llama3.2:3b, payload=3143 chars
+[2026-10-05T01:13:02.151444] [analysis] Ollama response: 2292 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Display Technology**: Samsung excels in display technology, while Apple excels in technology and ecosystem.\n\t* Samsung's larger b"
+[2026-10-05T01:13:02.165066] [writer] Calling Ollama model=llama3.2:3b, payload=3103 chars
+[2026-10-05T01:15:01.981292] [writer] Ollama response: 4581 chars. First 200: "**Final Research Report: Apple vs Samsung - A Comparative Analysis**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the key findings and empirical data on Apple and Samsung's pro"
+[2026-10-05T01:15:02.010879] [critic] Calling Ollama model=llama3.2:3b, payload=4968 chars
+[2026-10-05T01:15:30.430758] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T08:35:29.747091] [supervisor] Calling Ollama model=llama3.2:3b, payload=346 chars
+[2026-10-05T08:35:48.217795] [supervisor] Ollama response: 451 chars. First 200: '1. What are the key differences in display quality between Apple and Samsung smartphones?\n2. How do the battery life and charging capabilities of Apple and Samsung compare?\n3. Which operating system ('
+[2026-10-05T08:35:57.471141] [Research] Combined Tavily payload: 2273 chars
+[2026-10-05T08:35:57.474653] [research] Calling Ollama model=llama3.2:3b, payload=2632 chars
+[2026-10-05T08:36:47.162824] [research] Ollama response: 2067 chars. First 200: "**Summary of Key Differences between Apple and Samsung Smartphones**\n\n**Display Quality**\n\nThe display quality of Apple and Samsung smartphones is a key differentiator. Samsung's AMOLED panels are con"
+[2026-10-05T08:36:47.168474] [Research] LLM result: 2067 chars. First 300: "**Summary of Key Differences between Apple and Samsung Smartphones**\n\n**Display Quality**\n\nThe display quality of Apple and Samsung smartphones is a key differentiator. Samsung's AMOLED panels are considered superior to Apple's OLED displays, offering sharper and more color-accurate images. DisplayM"
+[2026-10-05T08:36:47.222073] [analysis] Calling Ollama model=llama3.2:3b, payload=2591 chars
+[2026-10-05T08:37:43.432494] [analysis] Ollama response: 2666 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Display Quality**: Samsung's AMOLED panels are considered superior to Apple's OLED displays, with DisplayMate giving the Samsung "
+[2026-10-05T08:37:43.486724] [writer] Calling Ollama model=llama3.2:3b, payload=3477 chars
+[2026-10-05T08:39:21.136375] [writer] Ollama response: 4576 chars. First 200: '**Final Research Report: Apple vs. Samsung Smartphones**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the differences between Apple and Samsung smartphones, focusing on display'
+[2026-10-05T08:39:21.151325] [critic] Calling Ollama model=llama3.2:3b, payload=4963 chars
+[2026-10-05T08:39:46.033299] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T10:27:20.606556] [supervisor] Calling Ollama model=llama3.2:3b, payload=346 chars
+[2026-10-05T10:27:35.382996] [supervisor] Ollama response: 489 chars. First 200: '1. What are the key differences in display technology between Apple and Samsung devices?\n2. How do the battery life and charging capabilities of Apple and Samsung devices compare?\n3. Which smartphone '
+[2026-10-05T10:27:39.469400] [Research] Combined Tavily payload: 2215 chars
+[2026-10-05T10:27:39.488631] [research] Calling Ollama model=llama3.2:3b, payload=2574 chars
+[2026-10-05T10:28:26.938571] [research] Ollama response: 2258 chars. First 200: "**Summary of Key Differences in Display Technology between Apple and Samsung Devices**\n\nApple and Samsung devices have distinct differences in display technology. Apple's display technology is known f"
+[2026-10-05T10:28:26.943820] [Research] LLM result: 2258 chars. First 300: "**Summary of Key Differences in Display Technology between Apple and Samsung Devices**\n\nApple and Samsung devices have distinct differences in display technology. Apple's display technology is known for its high-quality and seamless user experience, thanks to its proprietary technology and unbeatabl"
+[2026-10-05T10:28:26.957969] [analysis] Calling Ollama model=llama3.2:3b, payload=2782 chars
+[2026-10-05T10:29:23.252663] [analysis] Ollama response: 2563 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Display Technology**: Apple's proprietary technology provides a seamless user experience, while Samsung's display technology offe"
+[2026-10-05T10:29:23.271320] [writer] Calling Ollama model=llama3.2:3b, payload=3374 chars
+[2026-10-05T10:31:56.321119] [writer] Ollama response: 6468 chars. First 200: "**Final Research Report: Apple vs Samsung - A Comparative Analysis**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the key differences and similarities between Apple's and Samsu"
+[2026-10-05T10:31:56.341912] [critic] Calling Ollama model=llama3.2:3b, payload=6855 chars
+[2026-10-05T10:32:27.938484] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-05T10:58:01.345642] [supervisor] Calling Ollama model=llama3.2:3b, payload=367 chars
+[2026-10-05T10:58:19.595414] [supervisor] Ollama response: 741 chars. First 200: '1. What are the average salary ranges for M.Tech graduates from IITs in India, compared to MS graduates from top US universities?\n2. What are the average starting salaries for M.Tech graduates from II'
+[2026-10-05T10:58:24.389362] [Research] Combined Tavily payload: 2059 chars
+[2026-10-05T10:58:24.415192] [research] Calling Ollama model=llama3.2:3b, payload=2418 chars
+[2026-10-05T10:59:31.677712] [research] Ollama response: 2489 chars. First 200: '**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India, Compared to MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech gr'
+[2026-10-05T10:59:31.687574] [Research] LLM result: 2489 chars. First 300: '**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India, Compared to MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech graduates from IITs in India are INR 7.5 lakhs per annum, with a range from INR 3 lakhs to INR 20 lakh'
+[2026-10-05T10:59:31.710963] [analysis] Calling Ollama model=llama3.2:3b, payload=3013 chars
+[2026-10-05T11:00:34.483249] [analysis] Ollama response: 1962 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data:**\n\n1. Average salary ranges for M.Tech graduates from IITs in India:\n\t* INR 7.5 lakhs per annum (average)\n\t* Range: INR 3 lakhs to INR 2"
+[2026-10-05T11:00:34.500885] [writer] Calling Ollama model=llama3.2:3b, payload=2773 chars
+[2026-10-05T11:02:32.929284] [writer] Ollama response: 4525 chars. First 200: '**Final Research Report: M.Tech Graduates from IITs in India vs MS Graduates from Top US Universities**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the average salary ranges, '
+[2026-10-05T11:02:32.946788] [critic] Calling Ollama model=llama3.2:3b, payload=4912 chars
+[2026-10-05T11:02:58.296956] [critic] Ollama response: 8 chars. First 200: 'APPROVED'
+[2026-10-10T12:44:13.975194] [supervisor] Calling Ollama model=llama3.2:3b, payload=367 chars
+[2026-10-10T12:44:35.015119] [supervisor] Ollama response: 662 chars. First 200: '1. What are the average salary ranges for M.Tech graduates from IITs in India versus MS graduates from top US universities?\n2. How do the job placement rates and industry connections differ for M.Tech'
+[2026-10-10T12:44:39.723422] [Research] Combined Tavily payload: 1739 chars
+[2026-10-10T12:44:39.741440] [research] Calling Ollama model=llama3.2:3b, payload=2098 chars
+[2026-10-10T12:45:52.418565] [research] Ollama response: 2444 chars. First 200: '**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India versus MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech graduate'
+[2026-10-10T12:45:52.426599] [Research] LLM result: 2444 chars. First 300: '**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India versus MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech graduates from IITs in India are approximately ₹6.5 lakhs to ₹20 lakhs per annum, with the highest salary be'
+[2026-10-10T12:45:52.441234] [analysis] Calling Ollama model=llama3.2:3b, payload=2968 chars
+[2026-10-10T12:47:13.193555] [analysis] Ollama response: 2185 chars. First 200: "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data**\n\n1. **Salary Ranges**: M.Tech graduates from IITs in India have a higher average salary range (₹6.5 lakhs to ₹20 lakhs per annum) compa"
+[2026-10-10T12:47:13.239679] [writer] Calling Ollama model=llama3.2:3b, payload=2996 chars
+[2026-10-10T12:50:09.943528] [writer] Ollama response: 5862 chars. First 200: '**Final Research Report: M.Tech Graduates from IITs vs. MS Graduates from Top US Universities**\n\n**Executive Summary**\n\nThis report presents a comprehensive analysis of the differences between M.Tech '
+[2026-10-10T12:50:09.962462] [critic] Calling Ollama model=llama3.2:3b, payload=6249 chars
+[2026-10-10T12:50:43.542206] [critic] Ollama response: 8 chars. First 200: 'APPROVED'

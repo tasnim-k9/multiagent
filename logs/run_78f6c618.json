@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2026-10-05T10:58:19.596956",
+    "agent": "Supervisor",
+    "duration_seconds": 18.26,
+    "input": "WHICH degree is better M.Tech from IIT or MS from US universities",
+    "output": "1. What are the average salary ranges for M.Tech graduates from IITs in India, compared to MS graduates from top US universities?\n2. What are the average starting salaries for M.Tech graduates from IITs in India, compared to MS graduates from top US universities in the field of [specific field, e.g. AI, data science, etc.]?\n3. How do the job placement rates for M.Tech graduates from IITs in India compare to MS graduates from top US universities?\n4. What are the average mid-career salaries for M."
+  },
+  {
+    "timestamp": "2026-10-05T10:59:31.692722",
+    "agent": "Research",
+    "duration_seconds": 72.09,
+    "input": "['1. What are the average salary ranges for M.Tech graduates from IITs in India, compared to MS graduates from top US universities?', '2. What are the average starting salaries for M.Tech graduates from IITs in India, compared to MS graduates from top US universities in the field of [specific field, e.g. AI, data science, etc.]?', '3. How do the job placement rates for M.Tech graduates from IITs in India compare to MS graduates from top US universities?']",
+    "output": "**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India, Compared to MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech graduates from IITs in India are INR 7.5 lakhs per annum, with a range from INR 3 lakhs to INR 20 lakhs. In contrast, MS graduates from top US universities in various fields, such as AI, can earn average starting salaries between INR 86 lakh and INR 1.7 crore. The job placement rates for M.Tech gradua"
+  },
+  {
+    "timestamp": "2026-10-05T11:00:34.485728",
+    "agent": "Analysis",
+    "duration_seconds": 62.78,
+    "input": "**Summary of Research Findings**\n\n**Query 1: Average Salary Ranges for M.Tech Graduates from IITs in India, Compared to MS Graduates from Top US Universities**\n\nThe average salary ranges for M.Tech graduates from IITs in India are INR 7.5 lakhs per annum, with a range from INR 3 lakhs to INR 20 lakhs. In contrast, MS graduates from top US universities in various fields, such as AI, can earn average starting salaries between INR 86 lakh and INR 1.7 crore. The job placement rates for M.Tech gradua",
+    "output": "**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data:**\n\n1. Average salary ranges for M.Tech graduates from IITs in India:\n\t* INR 7.5 lakhs per annum (average)\n\t* Range: INR 3 lakhs to INR 20 lakhs\n2. Average starting salaries for MS graduates from top US universities in AI:\n\t* INR 86 lakh to INR 1.7 crore (average)\n3. Job placement rates for M.Tech graduates from IITs in India:\n\t* Not directly comparable to MS graduates from top US universities\n4. Indian Institute of Technology Delhi "
+  },
+  {
+    "timestamp": "2026-10-05T11:02:32.931982",
+    "agent": "Writer",
+    "duration_seconds": 118.44,
+    "input": "Analysis:\n**Analysis Agent's Insights**\n\n**Key Findings & Empirical Data:**\n\n1. Average salary ranges for M.Tech graduates from IITs in India:\n\t* INR 7.5 lakhs per annum (average)\n\t* Range: INR 3 lakhs to INR 20 lakhs\n2. Average starting salaries for MS graduates from top US universities in AI:\n\t* INR 86 lakh to INR 1.7 crore (average)\n3. Job placement rates for M.Tech graduates from IITs in India:\n\t* Not directly comparable to MS graduates from top US universities\n4. Indian Institute of Technol",
+    "output": "**Final Research Report: M.Tech Graduates from IITs in India vs MS Graduates from Top US Universities**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the average salary ranges, job placement rates, and rankings of M.Tech graduates from Indian Institutes of Technology (IITs) in India and MS graduates from top US universities in the field of Artificial Intelligence (AI). The analysis reveals significant discrepancies in average salary ranges, job placement rates, and ranking"
+  },
+  {
+    "timestamp": "2026-10-05T11:02:58.299052",
+    "agent": "Critic",
+    "duration_seconds": 25.36,
+    "input": "**Final Research Report: M.Tech Graduates from IITs in India vs MS Graduates from Top US Universities**\n\n**Executive Summary**\n\nThis report provides an in-depth analysis of the average salary ranges, job placement rates, and rankings of M.Tech graduates from Indian Institutes of Technology (IITs) in India and MS graduates from top US universities in the field of Artificial Intelligence (AI). The analysis reveals significant discrepancies in average salary ranges, job placement rates, and ranking",
+    "output": "APPROVED"
+  }
+]

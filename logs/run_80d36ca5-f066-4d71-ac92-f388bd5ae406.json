@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2026-10-04T23:59:33.752944",
+    "agent": "Supervisor",
+    "duration_seconds": 13.72,
+    "input": "indian farmers",
+    "output": "1. What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?\n\n2. How do Indian farmers currently access and utilize digital technologies, such as mobile banking and e-commerce platforms, to improve their agricultural productivity and income?\n\n3. What are the most effective policies and programs implemented by the Indian government to support the welfare and economic empowerment of farmers, and what are their areas of succe"
+  },
+  {
+    "timestamp": "2026-10-05T00:02:33.907862",
+    "agent": "Research",
+    "duration_seconds": 180.14,
+    "input": "['1. What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?', '2. How do Indian farmers currently access and utilize digital technologies, such as mobile banking and e-commerce platforms, to improve their agricultural productivity and income?', '3. What are the most effective policies and programs implemented by the Indian government to support the welfare and economic empowerment of farmers, and what are their areas of",
+    "output": "**Summary of Sub-Questions and Comprehensive Answers**\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?**\n\nThe primary factors contributing to the decline of small-scale farming in India include:\n\n1. Climate change and unsustainable agricultural practices, which threaten soil health and crop yields.\n2. Adoption of modern agricultural practices and use of technology, which is inadequate compared to Gree"
+  },
+  {
+    "timestamp": "2026-10-05T00:03:56.463117",
+    "agent": "Analysis",
+    "duration_seconds": 82.54,
+    "input": "**Summary of Sub-Questions and Comprehensive Answers**\n\n**Query 1: What are the primary factors contributing to the decline of small-scale farming in India, and how do they impact rural livelihoods?**\n\nThe primary factors contributing to the decline of small-scale farming in India include:\n\n1. Climate change and unsustainable agricultural practices, which threaten soil health and crop yields.\n2. Adoption of modern agricultural practices and use of technology, which is inadequate compared to Gree",
+    "output": "**Insights:**\n\n1. The decline of small-scale farming in India is a complex issue with multiple factors contributing to it, including climate change, unsustainable agricultural practices, and adoption of modern technologies.\n2. Digital technologies, such as mobile banking and e-commerce platforms, have improved market access and bargaining power for farmers, leading to income gains of 10-30%.\n3. The Indian government has implemented various policies and programs to support farmers, including PM-K"
+  },
+  {
+    "timestamp": "2026-10-05T00:05:21.721602",
+    "agent": "Writer",
+    "duration_seconds": 85.24,
+    "input": "Analysis:\n**Insights:**\n\n1. The decline of small-scale farming in India is a complex issue with multiple factors contributing to it, including climate change, unsustainable agricultural practices, and adoption of modern technologies.\n2. Digital technologies, such as mobile banking and e-commerce platforms, have improved market access and bargaining power for farmers, leading to income gains of 10-30%.\n3. The Indian government has implemented various policies and programs to support farmers, incl",
+    "output": "**Final Research Report: The Complex Issue of Small-Scale Farming in India**\n\n**Executive Summary**\n\nSmall-scale farming in India is a complex issue with multiple factors contributing to its decline. Climate change, unsustainable agricultural practices, and the adoption of modern technologies are some of the key factors. However, digital technologies, government policies, and social and cultural factors also play a significant role in shaping farm structure and transition. This report provides a"
+  },
+  {
+    "timestamp": "2026-10-05T00:05:42.728420",
+    "agent": "Critic",
+    "duration_seconds": 20.99,
+    "input": "**Final Research Report: The Complex Issue of Small-Scale Farming in India**\n\n**Executive Summary**\n\nSmall-scale farming in India is a complex issue with multiple factors contributing to its decline. Climate change, unsustainable agricultural practices, and the adoption of modern technologies are some of the key factors. However, digital technologies, government policies, and social and cultural factors also play a significant role in shaping farm structure and transition. This report provides a",
+    "output": "APPROVED"
+  }
+]

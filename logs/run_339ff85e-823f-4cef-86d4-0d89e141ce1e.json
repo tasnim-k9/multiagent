@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-10-04T23:34:32.177088",
+    "agent": "Supervisor",
+    "duration_seconds": 16.5,
+    "input": "indian farmers and their lifestyle",
+    "output": "1. What are the primary sources of income for Indian farmers, and how have they changed over the past decade?\n\n2. How do Indian farmers typically allocate their time and resources across different aspects of their daily lives, such as farming, family, and social activities?\n\n3. What are the most common farming practices and techniques used by Indian farmers, and how do they impact the environment and local ecosystems?\n\n4. How do Indian farmers access and utilize modern technology, such as mobile"
+  },
+  {
+    "timestamp": "2026-10-04T23:37:34.555841",
+    "agent": "Research",
+    "duration_seconds": 182.37,
+    "input": "['1. What are the primary sources of income for Indian farmers, and how have they changed over the past decade?', '2. How do Indian farmers typically allocate their time and resources across different aspects of their daily lives, such as farming, family, and social activities?', '3. What are the most common farming practices and techniques used by Indian farmers, and how do they impact the environment and local ecosystems?', '4. How do Indian farmers access and utilize modern technology, such a",
+    "output": "Here are the summaries of the sub-questions:\n\n**Query 1: What are the primary sources of income for Indian farmers, and how have they changed over the past decade?**\n\nIndian farmers' primary sources of income have changed over the past decade. According to the Union Budget 2026, the government has allocated INR 1.63 lakh crore for agriculture, emphasizing the importance of upgrading farm practices and enhancing livelihood prospects. The primary sources of income for Indian farmers include:\n\n* Fa"
+  }
+]

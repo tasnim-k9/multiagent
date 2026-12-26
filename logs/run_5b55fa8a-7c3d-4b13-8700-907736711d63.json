@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-10-04T23:56:51.059927",
+    "agent": "Supervisor",
+    "duration_seconds": 13.66,
+    "input": "indian farmers and their problems",
+    "output": "1. What are the primary factors contributing to the decline of small and marginal farmers in India, and how can they be addressed?\n\n2. How do climate change and weather patterns affect crop yields and farming practices in India, and what are the potential consequences for farmers?\n\n3. What are the most significant challenges faced by farmers in accessing credit and financial services in India, and how can these challenges be mitigated?\n\n4. In what ways do government policies and initiatives impa"
+  },
+  {
+    "timestamp": "2026-10-04T23:59:24.179770",
+    "agent": "Research",
+    "duration_seconds": 153.1,
+    "input": "['1. What are the primary factors contributing to the decline of small and marginal farmers in India, and how can they be addressed?', '2. How do climate change and weather patterns affect crop yields and farming practices in India, and what are the potential consequences for farmers?', '3. What are the most significant challenges faced by farmers in accessing credit and financial services in India, and how can these challenges be mitigated?', '4. In what ways do government policies and initiati",
+    "output": "Based on the provided sub-questions and search results, here are the comprehensive summaries:\n\n**Query 1: What are the primary factors contributing to the decline of small and marginal farmers in India, and how can they be addressed?**\n\nThe primary factors contributing to the decline of small and marginal farmers in India include:\n\n1. Defective land: Small landholdings, often fragmented, limit crop diversification and access to adequate irrigation facilities.\n2. Limited scope for crop diversific"
+  }
+]
